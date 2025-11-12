@@ -74,7 +74,7 @@ const ShoppingCart = () => {
             placeholder="e.g. 150"
             required
           />
-        
+
           <button type="submit" className="add-btn">
             Add Item
           </button>
